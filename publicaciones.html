@@ -710,31 +710,89 @@
         <div>
             <span class="text-cyan-300 font-semibold uppercase tracking-widest text-xs block mb-2">Ética, Regulación y Transparencia</span>
             <h2 class="font-heading text-2xl md:text-3xl font-bold text-white leading-snug mb-4">
-                La caja negra de la IA: ¿puede ayudar a descubrir fármacos?
+                La caja negra de la inteligencia artificial: ¿podemos confiar en lo que no entendemos?
             </h2>
             <div class="text-slate-200 text-sm md:text-base font-light space-y-4 leading-relaxed">
                 <p>
-                    Algunos modelos de inteligencia artificial son difíciles de interpretar: ofrecen una predicción útil sin que podamos reconstruir con precisión todos los patrones internos que han seguido para llegar a ella. Es lo que llamamos una <strong>“caja negra”</strong>. Que un modelo sea opaco no significa que esté prohibido; lo determinante es para qué se utiliza y qué riesgo implica.
+                    La inteligencia artificial está transformando la investigación biomédica y el desarrollo de medicamentos. Sin embargo, algunos modelos generan predicciones cuyo funcionamiento interno resulta difícil de interpretar, planteando una cuestión fundamental: ¿podemos confiar en los resultados de una IA si no comprendemos cómo ha llegado a ellos?
                 </p>
 
-                <div class="space-y-3 pt-1">
-                    <div class="bg-navy-pastel/60 p-4 rounded-xl border border-navy">
-                        <h3 class="font-heading text-base font-bold text-cyan-300 mb-1">1. Investigar: se puede</h3>
-                        <p class="text-sm text-slate-300">En descubrimiento temprano, la IA ayuda a priorizar moléculas o generar hipótesis que después se comprobarán en el laboratorio. Aquí la predicción no sustituye a la evidencia experimental ni afecta directamente a pacientes.</p>
-                    </div>
-                    <div class="bg-navy-pastel/60 p-4 rounded-xl border border-navy">
-                        <h3 class="font-heading text-base font-bold text-cyan-300 mb-1">2. Aportar evidencia sobre un medicamento: exige validación</h3>
-                        <p class="text-sm text-slate-300">Cuando los resultados respaldan la calidad, seguridad o eficacia de un fármaco, agencias como la <strong>EMA</strong> y la <strong>FDA</strong> exigen demostrar su fiabilidad según el contexto de uso, con documentación rigurosa y reproducibilidad.</p>
-                    </div>
-                    <div class="bg-navy-pastel/60 p-4 rounded-xl border border-navy">
-                        <h3 class="font-heading text-base font-bold text-cyan-300 mb-1">3. Decidir sobre pacientes: máximas garantías</h3>
-                        <p class="text-sm text-slate-300">En sistemas clasificados como de alto riesgo, el <strong>Reglamento Europeo de IA</strong> exige transparencia, gestión de riesgos y supervisión humana. La IA nunca asume responsabilidad legal: esta recae siempre en las organizaciones y profesionales.</p>
-                    </div>
+                <h3 class="font-heading text-lg font-bold text-cyan-300 pt-2">1. ¿Qué es la «caja negra» de la IA?</h3>
+                <p>
+                    La IA puede utilizarse para identificar dianas terapéuticas, predecir propiedades moleculares y seleccionar candidatos a medicamentos. Algunos modelos de <em>deep-learning</em> reconocen patrones complejos en grandes conjuntos de datos, pero no siempre permiten comprender qué características han sido determinantes en la predicción.
+                </p>
+                <p>
+                    Por ejemplo, una red neuronal puede predecir que una molécula presenta una determinada actividad biológica sin que resulte sencillo identificar qué partes de su estructura han influido en el resultado. Esta dificultad se conoce como el problema de la <strong>“caja negra”</strong>. Aunque no implica que la predicción sea incorrecta, puede dificultar:
+                </p>
+                <ul class="list-disc pl-5 space-y-1.5 text-slate-300">
+                    <li>La detección de errores y posibles sesgos.</li>
+                    <li>La evaluación crítica de los resultados.</li>
+                    <li>La comprensión de las limitaciones del modelo.</li>
+                </ul>
+
+                <h3 class="font-heading text-lg font-bold text-cyan-300 pt-2">2. Implicaciones éticas y sociales</h3>
+                <p>
+                    La dificultad para interpretar estos modelos no es únicamente un problema técnico, sino que afecta directamente a la confianza y al uso responsable de la tecnología en biomedicina:
+                </p>
+                <ul class="list-disc pl-5 space-y-1.5 text-slate-300">
+                    <li><strong>Transparencia:</strong> conocer las capacidades y limitaciones del modelo y los datos en los que se basa.</li>
+                    <li><strong>Responsabilidad:</strong> garantizar que las decisiones apoyadas por IA estén supervisadas y adecuadamente justificadas.</li>
+                    <li><strong>Confianza pública:</strong> evitar que una predicción computacional se confunda con un resultado experimental o con un medicamento de eficacia ya demostrada.</li>
+                    <li><strong>Detección de sesgos:</strong> identificar si el modelo utiliza patrones accidentales de los datos en lugar de relaciones biológicas relevantes.</li>
+                </ul>
+
+                <h3 class="font-heading text-lg font-bold text-cyan-300 pt-2">3. ¿Cómo intenta la ciencia abrir la caja negra?</h3>
+                <p>
+                    La inteligencia artificial explicable (<strong>Explainable Artificial Intelligence, XAI</strong>) reúne diferentes métodos cuyo objetivo es hacer más comprensibles las predicciones. Un ejemplo es el trabajo de <strong>Proietti et al. (2024)</strong>, que adaptaron la técnica <em>Concept Whitening</em> a redes neuronales de grafos (donde los átomos son nodos y los enlaces son conexiones) para relacionar sus representaciones internas con conceptos químicos conocidos, empleando además <em>GNNExplainer</em> (Ying et al.) para señalar las subestructuras moleculares clave en cada predicción.
+                </p>
+                <p>
+                    Al evaluar esta estrategia en conjuntos de datos moleculares de referencia, lograron mejoras de interpretabilidad con un rendimiento predictivo competitivo, demostrando que es viable integrar herramientas de análisis interno en el descubrimiento de fármacos.
+                </p>
+                <div class="flex flex-wrap gap-3 pt-1">
+                    <a href="https://doi.org/10.1007/s10994-023-06369-y" target="_blank" rel="noopener noreferrer" class="text-cyan-300 hover:underline text-xs font-semibold flex items-center gap-1.5 bg-navy-pastel px-3 py-2 rounded-lg border border-navy">
+                        <i class="fa-solid fa-file-lines"></i> Proietti et al. (2024) · Machine Learning
+                    </a>
+                    <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC7138248/" target="_blank" rel="noopener noreferrer" class="text-cyan-300 hover:underline text-xs font-semibold flex items-center gap-1.5 bg-navy-pastel px-3 py-2 rounded-lg border border-navy">
+                        <i class="fa-solid fa-file-lines"></i> Ying et al. (2019) · GNNExplainer
+                    </a>
                 </div>
 
-                <p class="border-l-2 border-cyan-400 pl-4 text-slate-300 italic">
-                    Una IA opaca puede ser valiosa para investigar, pero no basta con que acierte. Cuanto mayor sea el impacto clínico de su uso, mayor debe ser la evidencia, el control y la responsabilidad humana.
+                <h3 class="font-heading text-lg font-bold text-cyan-300 pt-2">4. ¿Qué dice la regulación?</h3>
+                <p>
+                    La <strong>Agencia Europea de Medicamentos (EMA)</strong> aborda este reto en su documento <em>Reflection paper on the use of Artificial Intelligence (AI) in the medicinal product lifecycle</em> (2024). Sus principales orientaciones incluyen:
                 </p>
+                <ul class="list-disc pl-5 space-y-1.5 text-slate-300">
+                    <li>Priorizar modelos transparentes cuando sea viable.</li>
+                    <li>Justificar adecuadamente el uso de modelos opacos.</li>
+                    <li>Documentar su desarrollo, rendimiento y validación.</li>
+                    <li>Gestionar los riesgos y realizar un seguimiento continuo de su funcionamiento.</li>
+                    <li>Utilizar métodos de IA explicable siempre que sea posible.</li>
+                </ul>
+                <p>
+                    De este modo, la EMA no prohíbe universalmente los modelos opacos, sino que exige una evaluación proporcional a su finalidad clínica y a los riesgos asociados.
+                </p>
+
+                <h3 class="font-heading text-lg font-bold text-cyan-300 pt-2">5. Explicar no significa demostrar</h3>
+                <p>
+                    Resulta imprescindible distinguir tres niveles distintos de garantía científica:
+                </p>
+                <ol class="list-decimal pl-5 space-y-1.5 text-slate-300">
+                    <li><strong>Explicabilidad:</strong> comprender qué características influyen en una predicción.</li>
+                    <li><strong>Validación:</strong> comprobar el rendimiento del modelo con datos adecuados e independientes.</li>
+                    <li><strong>Evidencia experimental:</strong> contrastar las predicciones mediante ensayos de laboratorio que verifiquen las propiedades biológicas esperadas.</li>
+                </ol>
+                <p>
+                    Una explicación interna no garantiza que la predicción sea correcta ni demuestra causalidad biológica; por ello, la IA actúa como herramienta de apoyo y nunca como sustituto de la validación científica.
+                </p>
+
+                <div class="border-l-2 border-cyan-400 pl-4 text-slate-300 italic space-y-2 mt-4">
+                    <p>
+                        Los avances en IA explicable permiten comprender mejor determinadas predicciones, pero no eliminan la necesidad de evaluar sus resultados y comprobarlos experimentalmente.
+                    </p>
+                    <p>
+                        Confiar en la IA en biomedicina no significa aceptar sus resultados sin cuestionarlos, sino conocer las evidencias que los respaldan y reconocer sus limitaciones.
+                    </p>
+                </div>
             </div>
         </div>
         <div class="pt-4 border-t border-navy flex flex-wrap gap-3 items-center justify-between">
